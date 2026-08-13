@@ -2,7 +2,9 @@ import React from "react";
 import Child from "./Child";
 function Parent({message}){
     return(
-<Child message={message} />
+        <div>
+<Child message={message}/>
+</div>
     )
 }
 export default Parent;
